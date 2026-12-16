@@ -2,10 +2,27 @@
   "version": 1,
   "repo": "realiran1396-bit/cloud-files",
   "branch": "main",
-  "updatedAt": "2026-12-16T16:57:22Z",
-  "count": 2,
+  "updatedAt": "2026-12-16T16:57:36Z",
+  "count": 3,
   "note": "فهرست فایل‌ها و شناسنامهٔ هرکدام؛ هر مورد یک url مستقیم دارد.",
   "files": [
+    {
+      "id": "12f0fb0c",
+      "name": "079-01-102-01-P01.pdf",
+      "format": "pdf",
+      "mime": "application/pdf",
+      "kind": "pdf",
+      "size": 1585804,
+      "sha256": "61efac316f9d226cdac24850365e2fa04df6620c960fbc3ebd78e40a2f391191",
+      "uploadedAt": "2026-12-16T16:57:19Z",
+      "updatedAt": "2026-12-16T16:57:19Z",
+      "title": "079-01-102-01-P01",
+      "description": "",
+      "tags": [],
+      "info": {},
+      "path": "vault/files/079-01-102-01-P01.pdf",
+      "url": "https://raw.githubusercontent.com/realiran1396-bit/cloud-files/main/vault/files/079-01-102-01-P01.pdf"
+    },
     {
       "id": "e830a900",
       "name": "incoming_&_metering_&coupler.pdf",
@@ -24,21 +41,21 @@
       "url": "https://raw.githubusercontent.com/realiran1396-bit/cloud-files/main/vault/files/incoming_%26_metering_%26coupler.pdf"
     },
     {
-      "id": "12f0fb0c",
-      "name": "079-01-102-01-P01.pdf",
+      "id": "11367b04",
+      "name": "OVERAL_SLD-REV.2-Model.pdf",
       "format": "pdf",
       "mime": "application/pdf",
       "kind": "pdf",
-      "size": 1585804,
-      "sha256": "61efac316f9d226cdac24850365e2fa04df6620c960fbc3ebd78e40a2f391191",
-      "uploadedAt": "2026-12-16T16:57:19Z",
-      "updatedAt": "2026-12-16T16:57:19Z",
-      "title": "079-01-102-01-P01",
+      "size": 648887,
+      "sha256": "a13b99a9bb6c463a2ccd5de6de115e0aa3ca95a089fef5948c9992290525d20b",
+      "uploadedAt": "2026-12-16T16:57:33Z",
+      "updatedAt": "2026-12-16T16:57:33Z",
+      "title": "OVERAL_SLD-REV.2-Model",
       "description": "",
       "tags": [],
       "info": {},
-      "path": "vault/files/079-01-102-01-P01.pdf",
-      "url": "https://raw.githubusercontent.com/realiran1396-bit/cloud-files/main/vault/files/079-01-102-01-P01.pdf"
+      "path": "vault/files/OVERAL_SLD-REV.2-Model.pdf",
+      "url": "https://raw.githubusercontent.com/realiran1396-bit/cloud-files/main/vault/files/OVERAL_SLD-REV.2-Model.pdf"
     }
   ]
 }
