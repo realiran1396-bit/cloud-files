@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "repo": "realiran1396-bit/cloud-files",
+  "branch": "main",
+  "updatedAt": "2026-12-16T16:56:52Z",
+  "count": 1,
+  "note": "فهرست فایل‌ها و شناسنامهٔ هرکدام؛ هر مورد یک url مستقیم دارد.",
+  "files": [
+    {
+      "id": "e830a900",
+      "name": "incoming_&_metering_&coupler.pdf",
+      "format": "pdf",
+      "mime": "application/pdf",
+      "kind": "pdf",
+      "size": 12402206,
+      "sha256": "3ef18a69b6cb27679b3033fb2d8af3563145ea1c39265c7eef0d52b597f683c0",
+      "uploadedAt": "2026-12-16T16:56:43Z",
+      "updatedAt": "2026-12-16T16:56:43Z",
+      "title": "incoming_&_metering_&coupler",
+      "description": "",
+      "tags": [],
+      "info": {},
+      "path": "vault/files/incoming_&_metering_&coupler.pdf",
+      "url": "https://raw.githubusercontent.com/realiran1396-bit/cloud-files/main/vault/files/incoming_%26_metering_%26coupler.pdf"
+    }
+  ]
+}
